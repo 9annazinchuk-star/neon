@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: neon-battle-mobile
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: EULER_API_KEY
+        sync: false
+      - key: TIKTOK_USERNAME
+        sync: false

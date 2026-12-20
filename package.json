@@ -1,0 +1,15 @@
+{
+  "name": "neon-battle",
+  "version": "0.16.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "2.5.0"
+  }
+}
