@@ -7,6 +7,6 @@
   "round": 2,
   "avatarCache": 10,
   "simulatedImageLoads": 2,
-  "drawCalls": 6436,
+  "drawCalls": 4956,
   "warning": "Mocked browser APIs; no pixels or actual WebGL tested."
 }
