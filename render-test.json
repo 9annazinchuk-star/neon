@@ -1,0 +1,12 @@
+{
+  "health": true,
+  "scene": true,
+  "admin": true,
+  "auth": true,
+  "websocket": true,
+  "simulatedGiftEvents": 100,
+  "duplicateEvents": 0,
+  "avatarUrlForwarded": true,
+  "journal": true,
+  "liveConnectionTested": false
+}

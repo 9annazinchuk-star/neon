@@ -1,0 +1,12 @@
+{
+  "fixedCamera": true,
+  "noDuplicateNamePanel": true,
+  "first100Stable": true,
+  "fallAt": 155,
+  "record": 310,
+  "round": 2,
+  "avatarCache": 10,
+  "simulatedImageLoads": 2,
+  "drawCalls": 6436,
+  "warning": "Mocked browser APIs; no pixels or actual WebGL tested."
+}

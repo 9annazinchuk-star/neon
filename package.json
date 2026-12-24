@@ -1,15 +1,12 @@
 {
-  "name": "neon-battle",
-  "version": "0.16.0",
+  "name": "tower-live-3d",
+  "version": "0.6.1",
   "private": true,
-  "type": "module",
-  "scripts": {
-    "start": "node server.mjs"
-  },
   "engines": {
-    "node": "22.x"
+    "node": ">=22 <23"
   },
-  "dependencies": {
-    "tiktok-live-connector": "2.5.0"
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_logic.cjs"
   }
 }

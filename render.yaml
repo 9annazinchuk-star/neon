@@ -1,15 +1,17 @@
 services:
   - type: web
-    name: neon-battle-mobile
+    name: tower-live-3d
     runtime: node
     plan: free
-    buildCommand: npm install --omit=dev
+    buildCommand: npm ci --ignore-scripts --no-audit --no-fund
     startCommand: npm start
-    healthCheckPath: /healthz
+    healthCheckPath: /health
     envVars:
-      - key: ADMIN_PASSWORD
-        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: ADMIN_TOKEN
+        generateValue: true
       - key: EULER_API_KEY
-        sync: false
-      - key: TIKTOK_USERNAME
         sync: false
