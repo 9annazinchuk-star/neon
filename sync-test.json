@@ -1,0 +1,5 @@
+{
+  "staleCursorReplayed": true,
+  "newGiftAfterStaleCursor": true,
+  "matchingEpochNoDuplicateReplay": true
+}
