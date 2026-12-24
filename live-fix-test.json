@@ -1,0 +1,9 @@
+{
+  "nicknamePriority": true,
+  "avatarNestedFields": true,
+  "photoProxyMock": true,
+  "liveStatusFromMockEvent": true,
+  "disconnectStatus": true,
+  "simulationsNotLive": true,
+  "realEulerTested": false
+}
